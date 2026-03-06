@@ -1,0 +1,55 @@
+.about-section {
+
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+text-align: center;
+flex-wrap: wrap;
+overflow: hidden;
+width: 100%;
+height: 100vh;
+box-sizing: border-box;
+background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("/preloader_img.jpg");
+background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+background-attachment: fixed;
+
+}
+
+.about-content {
+
+    padding: 1rem;
+    font-size: small;
+
+}
+
+/* ============ Responsive ============= */
+
+/* Mini Tabs */
+
+@media(min-width: 580px) {
+    .about-content {
+        font-size: medium;
+    }
+}
+
+/* Tabs */
+
+@media(min-width: 768px) {
+    .about-content {
+        font-size: large;
+    }
+}
+
+/* Desktop/laptop */
+
+@media(min-width: 1024px) {
+    .about-content {
+        font-size: x-large;
+    }
+}
+
+
+

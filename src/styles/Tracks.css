@@ -1,0 +1,238 @@
+.tracks {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+    padding: 2rem 0;
+    box-sizing: border-box;
+
+}
+
+.tracks-container {
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 2rem;
+
+}
+
+.card {
+
+    border: 1px solid rgb(21, 19, 19);
+    background-color: #191717;
+    padding: 0.7rem 0.8rem;
+    /* border-radius: 10px; */
+
+}
+
+.track-card {
+
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    height: 200px;
+    width: 100%;
+    padding: 1rem;
+    /* border-radius: 10px; */
+
+}
+
+.img1 {
+
+    background-image: url("/horizontal.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+.img2 {
+
+    background-image: url("/horizontal_2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+.img3 {
+
+    background-image: url("/horizontal_3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+.img4 {
+
+    background-image: url("/preloader_image.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+.tracks-title {
+
+    font-size: 1.9rem;
+    position: relative;
+    
+}
+
+.tracks-title::before {
+
+    content: "";
+    display: block;
+    width: 4px;
+    height: 60px;
+    background-color: #ff004f;
+    position: absolute;
+    left: -1rem;
+}
+
+.tracks-title::after {
+
+    content: "";
+    display: block;
+    width: 4px;
+    height: 60px;
+    background-color: #ff004f;
+    position: absolute;
+    right: -1rem;
+    top: 0;
+}
+
+.track-card-text {
+
+    margin-top: 1rem;
+    font-size: 0.7rem;
+
+}
+
+.play-button {
+
+    padding: 0 1rem;
+    border-radius: 0.8rem;
+    margin-top: 0.1rem;
+    font-size: small;
+    font-weight: 600;
+
+}
+
+/* ================= Responsive ================= */
+
+/* Mini Tablets */
+
+@media(min-width: 580px) {
+
+.tracks {
+    padding: 3rem 0;
+}    
+
+.tracks-container {
+    gap: 0.8rem;
+}    
+
+.track-card {
+    height: 250px;
+    width: 450px;
+    padding: 2rem;
+}
+
+.tracks-title {
+    font-size: 2rem;
+}
+
+.track-card-text {
+    font-size: 0.8rem;
+}
+
+.card {
+    padding: 1rem 1.5rem;
+}
+.play-button {
+    padding: 0 1.4rem;
+    font-size: 0.8rem;
+}
+
+}
+
+/* Tablets / Medium Screens */
+
+@media(min-width: 768px) {
+
+    .tracks {
+       padding: 4rem 0;
+    }
+
+    .tracks-container {
+        gap: 1rem;
+        margin-top: 3rem; 
+    }
+
+    .track-card {
+        height: 300px;
+        width: 500px;
+        padding: 2rem;
+    }
+
+    .tracks-title {
+        font-size: 2.4rem;
+    }
+
+    .track-card-text {
+        margin-top: 1.2rem;
+        font-size: 0.9rem;
+    }
+    .card {
+        padding: 1rem;
+    }
+    .play-button {
+        padding: 0 1.6rem;
+        font-size: medium;
+    }
+
+}
+
+/* Desktops / Large Screens */
+
+@media(min-width:1024px) {
+
+    .tracks {
+       padding: 6rem 0;
+    }
+
+    .tracks-container {
+       gap: 1.5rem;
+       margin-top: 3.5rem;
+    }
+ 
+    .track-card {
+        height: 500px;
+        width: 500px;
+        padding: 2rem;
+    }
+
+    .tracks-title {
+        font-size: 2.9rem;
+    }
+
+    .track-card-text {
+        margin-top: 1.5rem;
+        font-size: 1.2rem;
+    }
+    .card {
+        padding: 0.8rem;
+    }
+    .play-button {
+        padding: 0 1.8rem;
+        font-size: large;
+    }
+
+}

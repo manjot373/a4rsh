@@ -1,0 +1,63 @@
+
+
+.preloader {
+
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+height: 100vh;
+background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("/preloader_image.jpg");
+background-size: cover;
+background-position: left center;
+background-repeat: no-repeat;
+
+}
+
+.preloader-text {
+
+color: rgb(245, 241, 241);
+font-size: 2rem; /* mobile size */
+text-shadow:    0 0 10px #3cc6c9;
+/* font-family: "PPNeueMontrealMono", monospace; */
+font-weight: 400;
+transform: scaleY(1.5); 
+
+animation: increaseSize 4s ease 1 alternate;
+
+}
+
+
+@keyframes increaseSize {
+
+  0% { opacity: 0.3; transform: scale(0.95); }
+  100% { opacity: 1; transform: scale(1.08); }
+
+}
+
+.offset-letter {
+  display: inline-block;
+transform: translateY(-4px);
+}
+
+
+/* Tablets */
+
+@media (min-width: 768px) {
+
+.preloader-text{
+
+font-size: 3rem;;
+
+}
+
+}
+
+@media (min-width: 1024px) {
+
+.preloader-text{
+
+    font-size: 5rem;   
+}
+
+}
